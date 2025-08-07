@@ -1,0 +1,2 @@
+dataset,task_type,exp_id,output_dir,real_data_csv,synth_model,bool_custom,KS_min,KS_max,KS_avg,TV_min,TV_max,TV_avg,ColumnShape,CorrSim_min,CorrSim_max,CorrSim_avg,CtinSim_min,CtinSim_max,CtinSim_avg,ColumnPairTrends,Overall_score
+data_example,classification,sample_exp_cls,outputs_cls,train_cls.csv,GaussianCopula,False,0.0,1.0,0.9248361308393157,0.0174246575342466,0.9817739726027397,0.6933402369417592,0.8177692799116955,0.8655339697840048,0.9999667746584433,0.9738765496177438,0.3118219178082192,0.9965753424657534,0.8434041480374793,0.8709024453325639,0.8443358626221297

@@ -1,0 +1,10 @@
+{
+	"primary_key":"Id",
+	"target": "SalePrice",
+	"drop_cols": ["MasVnrType", "Foundation", "ExterCond", "BsmtFinSF2", "Condition1", 
+		"Exterior1st", "MiscVal", "ExterQual", "HeatingQC", "Alley", "MasVnrArea", 
+		"PavedDrive", "TotalBsmtSF", "OpenPorchSF", "EnclosedPorch", "BsmtQual", 
+		"Id", "BsmtFinType1", "BsmtFinSF1", "Heating", "TotRmsAbvGrd", "RoofMatl", 
+		"Exterior2nd", "BsmtFinType2", "SalePrice", "ScreenPorch", 
+		"WoodDeckSF", "Condition2", "3SsnPorch", "BsmtExposure", "BsmtUnfSF", "BsmtCond"]
+}
